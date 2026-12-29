@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RawatPro | Aplikasi pengurusan spa dan pusat urut di Brunei</title>
+  <meta name="description" content="Tempahan, kehadiran, komisen terapis dan aliran tunai semua cawangan dalam satu aplikasi. Untuk spa, pusat urut dan refleksologi di Brunei.">
+  <meta name="theme-color" content="#f6b921">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RawatPro: semua cawangan spa awda, dalam satu telefon">
+  <meta property="og:description" content="Tempahan, kehadiran, komisen terapis dan aliran tunai dalam satu aplikasi.">
+  <!-- Selepas domain aktif, tukar kepada alamat penuh: https://rawatpro.com/assets/og.png -->
+  <meta property="og:image" content="assets/og.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;800&family=Hanken+Grotesk:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#kandungan">Terus ke kandungan</a>
+
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#atas"><img src="assets/favicon.svg" alt="" width="34" height="34">RawatPro</a>
+      <nav aria-label="Navigasi utama">
+        <a href="#ciri">Ciri</a>
+        <a href="#harga">Harga</a>
+        <a href="#soalan">Soalan</a>
+      </nav>
+      <a class="btn btn-ink btn-small" href="#demo">Minta demo</a>
+    </div>
+  </header>
+
+  <main id="kandungan">
+    <section class="hero" id="atas">
+      <div class="wrap">
+        <div class="hero-copy">
+          <h1>Semua cawangan spa awda, dalam satu telefon.</h1>
+          <div>
+            <p>RawatPro menyusun tempahan, kehadiran, komisen terapis dan aliran tunai untuk spa, pusat urut dan refleksologi.</p>
+            <a class="btn btn-ink" href="#demo">Minta demo di WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="board" id="papan">
+          <div class="board-head">
+            <div class="tabs" role="group" aria-label="Pilih cawangan contoh"></div>
+            <span class="sample">Data contoh</span>
+          </div>
+          <div class="board-scroll" tabindex="0" role="region" aria-label="Jadual terapis contoh">
+            <div class="grid"></div>
+          </div>
+          <dl class="totals" aria-live="polite"></dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap calc" aria-labelledby="calc-title">
+      <div>
+        <h2 id="calc-title">Kira komisen tanpa buku catatan.</h2>
+        <p>Cuba dengan angka perniagaan awda. Dalam RawatPro, rekod sesi terapis menjadi asas kiraan gaji dan komisen, jadi awda tidak perlu mengumpul catatan setiap hujung bulan.</p>
+      </div>
+      <form class="calc-box" id="kira">
+        <label>Bilangan terapis <output id="o-terapis"></output>
+          <input type="range" id="terapis" min="1" max="40" value="8"></label>
+        <label>Sesi setiap terapis sebulan <output id="o-sesi"></output>
+          <input type="range" id="sesi" min="10" max="150" step="5" value="60"></label>
+        <label>Harga purata satu sesi <output id="o-harga"></output>
+          <input type="range" id="hargaSesi" min="10" max="120" step="5" value="35"></label>
+        <label>Kadar komisen <output id="o-kadar"></output>
+          <input type="range" id="kadar" min="5" max="60" step="5" value="30"></label>
+        <div class="calc-out" aria-live="polite">
+          <div><span>Komisen seorang terapis</span><strong id="r-satu"></strong></div>
+          <div><span>Jumlah komisen sebulan</span><strong id="r-semua"></strong></div>
+          <div><span>Baki jualan selepas komisen</span><strong id="r-baki"></strong></div>
+        </div>
+      </form>
+    </section>
+
+    <section class="features" id="ciri" aria-labelledby="ciri-title">
+      <div class="wrap">
+        <h2 id="ciri-title">Setiap orang nampak kerja masing-masing.</h2>
+        <div class="roles">
+          <article>
+            <h3>Pemilik</h3>
+            <ul>
+              <li>Laporan jualan dan prestasi cawangan</li>
+              <li>Aliran tunai dan kos operasi</li>
+              <li>Gaji, komisen dan pinjaman staf</li>
+              <li>Log aktiviti pengguna</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Kaunter</h3>
+            <ul>
+              <li>Tempahan mengikut cawangan dan terapis</li>
+              <li>Pengesahan pembayaran</li>
+              <li>Imbas tiket pelanggan</li>
+              <li>Jualan produk dan inventori</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Terapis</h3>
+            <ul>
+              <li>Rekod kehadiran</li>
+              <li>Jadual sesi</li>
+              <li>Slip gaji</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Pelanggan</h3>
+            <ul>
+              <li>Tempahan dalam talian</li>
+              <li>Akaun ahli, mata ganjaran dan baucar</li>
+              <li>Notifikasi melalui WhatsApp</li>
+              <li>Saluran maklum balas dan aduan</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap proof">
+      <h2>Diuji di kaunter sebenar, bukan hanya di pejabat.</h2>
+      <p>RawatPro dibangunkan dan diuji bersama Yuzana Massage, rangkaian pusat urut di Brunei. Aliran kerjanya datang daripada operasi harian: pelanggan masuk, terapis bertugas, bayaran diterima, gaji dikira.</p>
+    </section>
+
+    <section class="wrap price" id="harga" aria-labelledby="harga-title">
+      <h2 id="harga-title">Bayar mengikut cawangan.</h2>
+      <p class="lead">Harga sebulan untuk setiap cawangan. Bayar setahun, percuma 2 bulan.</p>
+      <div class="plans">
+        <article>
+          <h3>Basic</h3>
+          <p class="amount"><small>BND</small>49</p>
+          <p>Untuk mula meninggalkan buku tempahan.</p>
+          <ul><li>Tempahan dalam talian</li><li>Data pelanggan</li><li>Kehadiran staf</li><li>Laporan jualan</li></ul>
+          <a class="btn btn-line" href="#demo" data-pakej="Basic">Pilih Basic</a>
+        </article>
+        <article class="main-plan">
+          <h3>Pro</h3>
+          <p class="amount"><small>BND</small>89</p>
+          <p>Untuk pemilik yang mahu gaji dan tunai turut tersusun.</p>
+          <ul><li>Semua dalam Basic</li><li>Gaji dan komisen terapis</li><li>Aliran tunai dan inventori</li><li>Ahli, mata ganjaran dan baucar</li><li>Notifikasi WhatsApp</li></ul>
+          <a class="btn btn-ink" href="#demo" data-pakej="Pro">Pilih Pro</a>
+        </article>
+        <article>
+          <h3>Multi-cawangan</h3>
+          <p class="amount"><small>dari BND</small>79</p>
+          <p>Untuk rangkaian dengan 3 cawangan atau lebih.</p>
+          <ul><li>Semua dalam Pro</li><li>Papan pemuka pusat</li><li>Logo dan warna sendiri</li><li>Domain sendiri</li></ul>
+          <a class="btn btn-line" href="#demo" data-pakej="Multi-cawangan">Pilih Multi-cawangan</a>
+        </article>
+      </div>
+      <p class="note">Persediaan awal dari BND 200, termasuk kemasukan data dan latihan staf.</p>
+    </section>
+
+    <section class="wrap faq" id="soalan" aria-labelledby="soalan-title">
+      <h2 id="soalan-title">Soalan biasa</h2>
+      <div>
+        <details open><summary>Perlukah beli komputer atau mesin khas?</summary><p>Tidak. RawatPro berjalan di pelayar telefon, tablet atau komputer, dan boleh dipasang pada skrin utama telefon.</p></details>
+        <details><summary>Bagaimana dengan data pelanggan sedia ada?</summary><p>Beritahu kami format data awda semasa demo, contohnya Excel atau buku catatan. Kemasukan data dibincangkan sebagai sebahagian daripada persediaan awal.</p></details>
+        <details><summary>Bolehkah guna logo spa sendiri?</summary><p>Boleh. Pakej Multi-cawangan menyokong logo, warna dan domain sendiri.</p></details>
+        <details><summary>Adakah RawatPro sesuai untuk klinik perubatan?</summary><p>Buat masa ini tidak. RawatPro dibina untuk spa, pusat urut dan refleksologi, dan tidak menyediakan rekod perubatan klinik.</p></details>
+      </div>
+    </section>
+
+    <section class="demo" id="demo" aria-labelledby="demo-title">
+      <div class="wrap demo-in">
+        <div>
+          <h2 id="demo-title">Lihat RawatPro dengan cara kerja spa awda.</h2>
+          <p>Isi tiga perkara ini. WhatsApp akan terbuka dengan mesej yang sudah siap untuk dihantar.</p>
+        </div>
+        <form id="borang">
+          <label>Nama awda<input name="nama" autocomplete="name" required></label>
+          <label>Nama spa atau pusat urut<input name="spa" autocomplete="organization" required></label>
+          <label>Bilangan cawangan<input name="cawangan" type="number" min="1" value="1" required></label>
+          <input type="hidden" name="pakej">
+          <p class="picked" hidden></p>
+          <button class="btn btn-sun" type="submit">Buka WhatsApp</button>
+          <p class="form-msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© <span id="tahun">2026</span> RawatPro</span>
+    <span>Untuk spa, pusat urut dan refleksologi di Brunei</span>
+  </footer>
+  <script src="assets/script.js"></script>
+</body>
+</html>
